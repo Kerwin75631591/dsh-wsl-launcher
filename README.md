@@ -109,3 +109,9 @@ set "URL=http://127.0.0.1:3080"
 - Windows 登录时自启：任务计划程序（登录触发器）指向 `start-dsh-web.cmd`，再把"打开浏览器"拆到另一个仅启动模式；
 - 隐藏控制台窗口：把入口换成 `.vbs`（`WScript.Shell.Run ... , 0`）包一层；
 - 开机自启 WSL 服务：参考 [peppy0510/wsl-service](https://github.com/peppy0510/wsl-service)。
+
+## 许可证
+
+本仓库原创内容采用 [MIT + No Capture（MITNC-1.1）](LICENSE)，属于源码可用许可（非 OSI 开源许可证）。
+
+原有版本及第三方材料继续适用原许可证。参见 [Anthropic 使用声明](ANTHROPIC-NOTICE.md)。
